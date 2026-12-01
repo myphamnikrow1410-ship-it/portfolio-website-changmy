@@ -1,0 +1,76 @@
+GHI CHÚ PHIÊN BẢN
+Phần 1–5 bên dưới ghi nhận bản đồng bộ CV trước refinements. Phần 6 ghi kết quả của bản Chang_My_Portfolio_Final_Refinements.zip.
+
+PHAM HONG CHANG MY — BUSINESS ANALYST PORTFOLIO
+Kiểm tra trước triển khai • 01/12/2026
+
+Nguồn đối chiếu
+- Prototype đã duyệt: Chang_My_Portfolio_Khoi_Phuc_GitHub_Vercel(1).zip.
+- Nội dung: Business Analyst CV - Pham Hong Chang My.pdf (3 trang) và yêu cầu chi tiết đi kèm.
+- GitHub main được đọc tại commit 453a9a6214c6d5699d3cff07139994af24f70f66. 28 tệp được Git theo dõi trùng nội dung với ZIP đầu vào. ZIP đầu vào còn có .gitignore và .nojekyll.
+
+1. Nội dung và HTML đã xuất bản sẵn
+- Thứ tự 6 section trực tiếp trong main và trong navigation: profile, background, projects, skills, achievements, contact. About Me và Philosophy nằm trong Profile.
+- Cả 3 đoạn About Me đã được so với HTML. Học vấn, GPA 3.48/4.00, hai ghi nhận và tên luận văn khớp nguồn.
+- HiTalent, Sân Vui, Giúp việc nhanh: 7/4/7 đóng góp, đúng vai trò, nền tảng, ngày và bộ công cụ. HiTalent mở sẵn và dẫn đến case study nội bộ cùng website dự án.
+- Các số liệu HiTalent: 1 User Story Map, ERD 24 entities, 10 Use Cases, 6 BPMN (1 AS-IS và 5 TO-BE), SRS có functional specifications, 6 User Flows, 6 State Diagrams và 37 UI mockups.
+- Sân Vui có Screen Map 9 màn hình cho Player/Court Booker và 17 UI mockups. Giúp việc nhanh có 9 modules, 49 functions, Screen Map 5 màn hình cho Service Coordinator và 15 UI mockups.
+- 28 kỹ năng trong 4 nhóm (9/10/4/5). 4 nội dung BA của LinkedIn, Excel và Word của Microsoft Office. English — TOEIC (2026): 420/495, 350/495, 150/200, 180/200 theo thứ tự Listening, Reading, Speaking, Writing. Vietnamese — Native.
+- 5 thành tích nghiên cứu theo 3 năm học (3/1/1). Bỏ một mục trong ZIP cũ về thị trường lao động do CV mới không liệt kê. Tên hội nghị 2023–2024 dùng cách viết đầy đủ trong yêu cầu của tác giả.
+- Đối chiếu mailto, tel, khu vực cư trú và URL portfolio. Không có URL hồ sơ LinkedIn cá nhân trong CV.
+
+2. Kiểm tra kỹ thuật đã chạy
+- Cả hai HTML được dựng từ src/content.json và scripts/build.mjs chỉ với module tích hợp Node. Kiểm thử từ bản giải nén: bỏ hai HTML dựng sẵn, chạy trình sinh từ ngoài thư mục dự án rồi chạy lại; nội dung đầu ra so theo byte. Cả hai lần khớp bản đóng gói. Node v24.22.3 dùng để kiểm thử cục bộ.
+- Kiểm tra cú pháp cả hai JS trình duyệt và script tạo HTML; phân tích JSON, HTML, SVG; giải mã ảnh WebP; kiểm tra thẻ title/H1, ID duy nhất trên mỗi trang, 18 đích anchor và 20 tham chiếu aria-labelledby/aria-controls.
+- So bằng byte với ZIP gốc cho stylesheet, hai JS, favicon và bốn WebP. Tất cả trùng bản gốc trong public/assets/.
+- Kiểm tra bản xuất bản gồm 10 tệp, đúng 2 trang HTML và 8 tài nguyên. Website dùng font stack có sẵn; không có request font từ bên thứ ba.
+- vercel.json được kiểm tra theo schema tải từ https://openapi.vercel.sh/vercel.json. Framework null (Other), installCommand và buildCommand rỗng, outputDirectory public, trailingSlash true. Các đường dẫn / và /projects/hitalent/ có sẵn index.html.
+- Kiểm tra bằng git check-ignore trong checkout sạch: đủ 16 tệp đều có thể git add. ZIP có .gitignore, không có thư mục bọc ngoài, node_modules, .git, thông tin đăng nhập hoặc tệp QA tạm trong public/.
+- Đã đối chiếu nguồn cấu hình và hướng dẫn: https://vercel.com/docs/builds/configure-a-build
+
+3. Liên kết ra ngoài
+- Mở bằng HTTP GET không đăng nhập và theo chuyển hướng: 11/11 URL riêng biệt trong PDF trả HTTP 200. Đối chiếu tiêu đề trang HiTalent, hai tài liệu Canva, sáu chứng chỉ và TOEIC. URL portfolio trong PDF khi kiểm tra đang phục vụ bản trang chủ cũ.
+- 6 liên kết theo mục trên chính website HiTalent: #storymap, #erd, #as-is, #to-be, #srs và #mockups. Đã kiểm tra ID đích và nội dung mục, cùng một số tệp SVG/BPMN, ERD và PDF SRS. Figma trả về trang HTML cho các URL nhúng. Quyền xem toàn bộ canvas, chỉnh sửa hoặc tải tài liệu từ tài khoản khác phụ thuộc dịch vụ bên ngoài.
+- Tài liệu BA và chứng chỉ lưu trữ bên ngoài cần kết nối mạng. Phần mô tả, hình ảnh portfolio và tương tác hai trang đã có sẵn trong dự án.
+
+4. Kiểm tra bằng trình duyệt thật
+- Đã mở trang bằng Chrome. Ma trận 7 chiều rộng 320/390/600/767/768/1024/1440 CSS pixel × 2 trang × 2 theme: đạt 28/28. Bốn ảnh WebP đã giải mã. Không phát hiện tràn ngang tài liệu, chữ vượt ngang khối chứa, điều hướng đè lên nút theme, ảnh hỏng hay lỗi JavaScript của website trong các phép thử.
+- So 224 phép đo trên các thành phần có thể so sánh giữa ZIP gốc và bản cuối: khớp 224/224. Phép đo gồm kích thước và các thuộc tính kiểu dáng của những thành phần như banner, chân dung, tiêu đề, dải phân cách, ảnh dự án và phần đầu case study. Các section di chuyển, số dòng nội dung mới và đích CTA khác với bản đầu theo yêu cầu.
+- Thử 48/48 liên kết cùng trang và 9/9 lần đóng/mở project accordion tại ba chiều rộng 390, 768 và 1440. Đã thử mở case study từ trang chủ, quay về Projects, mở trực tiếp hai accordion bằng fragment, điều hướng mục lục, Back to Top, nút copy email, menu mobile và phím Escape. Theme lưu được sau reload và khi chuyển trang.
+- Xem trực tiếp các vùng tiêu biểu ở desktop, tablet và mobile gồm profile, skills, case study và deliverable library.
+- GET trong Chrome qua preview kiểm thử trả HTTP 200 cho /, /projects/hitalent/, CSS, hai JS, favicon và bốn WebP. Trong môi trường preview, công cụ xem trước tự chèn đoạn live reload vào hai HTML và SVG. Đoạn đó không có trong tệp nguồn hoặc ZIP bàn giao.
+
+5. Phạm vi kiểm chứng
+- Không đẩy commit lên GitHub, thay cài đặt tài khoản hoặc deploy bản này lên Vercel. Cần kiểm tra lại production URL sau khi push đúng commit.
+- Tablet/mobile đã thử bằng viewport Chrome; chưa thử Safari/iOS hoặc trên thiết bị vật lý. Đã kiểm tra href email/điện thoại và phản hồi Copy; không thực hiện cuộc gọi hoặc gửi email.
+- Xem README.md để sao lưu, đồng bộ repository, redeploy và thử cả hai đường dẫn production.
+
+
+6. FINAL REFINEMENTS — 01/12/2026
+Nguồn đối chiếu: Chang_My_BA_Portfolio_Final_2026(1).zip và toàn bộ 3 trang DOCX Một số điểm cần chỉnh sửa(3), gồm 3 hình minh họa.
+
+Phạm vi thay đổi
+- Background bỏ duy nhất liên kết Research achievements. Không có nội dung mở rộng nằm trong Background để loại thêm; section Achievements riêng và toàn bộ học vấn còn nguyên.
+- HiTalent bỏ duy nhất nút Explore case study trên trang chủ. Nút View và URL, toàn bộ thông tin project và tệp public/projects/hitalent/index.html giữ nguyên.
+- Let's Connect hiển thị email cạnh nút Email Me. Nút dùng icon mail và kiểu button primary có sẵn, mở https://mail.google.com/mail/?view=cm&fs=1&to=myphamnikrow1410@gmail.com trong tab mới. Các contact khác và footer giữ nguyên.
+- Homepage và generator được cập nhật đồng thời. README chỉ sửa tên ZIP và bước kiểm tra HiTalent để phù hợp với việc bỏ nút. Báo cáo này ghi kết quả cập nhật.
+
+Bảo toàn và kiểm thử execution/static
+- 16 tệp và cấu trúc đường dẫn giống ZIP đầu vào. Không thêm hoặc xóa tệp.
+- 4 tệp đổi nội dung: scripts/build.mjs, public/index.html, README.md, DEPLOYMENT-QA.txt.
+- 12 tệp còn lại trùng byte, bao gồm CSS, toàn bộ JavaScript, favicon, 4 ảnh, case study, src/content.json, vercel.json và .gitignore.
+- Cấu trúc HTML các khu vực Profile, Skills, Achievements, Sân Vui, Giúp việc nhanh, navigation và footer trùng bản gốc. Background và HiTalent trùng sau khi bỏ đúng anchor yêu cầu. Không sửa CSS hoặc thêm khoảng trống thay cho nút đã xóa.
+- 36 tham chiếu nội bộ tới tài nguyên, trang và anchor đều hợp lệ. ID không trùng.
+- Kiểm tra cú pháp JavaScript đạt. Chạy generator từ ngoài thư mục dự án trong bản sao sạch, dựng lại hai HTML và so byte với bản bàn giao đạt.
+- Giữ outputDirectory public, framework null, buildCommand rỗng, installCommand rỗng và trailingSlash true. Không có package.json trong ZIP đầu vào; bản này dùng lại cấu trúc static đó.
+
+Kiểm thử trình duyệt
+- Chrome mở hai trang ở 320, 390, 768 và 1440 CSS pixel, cả light và dark: đạt 16/16 tổ hợp. Không phát hiện tràn ngang, chữ vượt khung, ảnh hỏng hoặc lỗi JavaScript trong các phép thử.
+- 104 phép so kích thước và kiểu hiển thị của các thành phần còn lại với bản gốc đều khớp.
+- 10/10 request HTTP tới homepage, HiTalent và tám tài nguyên trả 200.
+- Click Email Me mở tab mới. URL có đúng view=cm, fs=1 và to=myphamnikrow1410@gmail.com.
+- Bộ kiểm tra quyền tự động chặn việc quan sát trang workspace.google.com sau chuyển hướng từ Google vì có thể đi vào vùng Google Workspace/đăng nhập ngoài phạm vi kiểm tra liên kết. Không tiếp tục truy cập đích này. Vì thế đã kiểm chứng URL và mở tab, chưa kiểm chứng màn hình compose sau đăng nhập.
+
+Giới hạn
+- Chưa triển khai bản refinements lên Vercel hoặc push GitHub. Chưa kiểm thử trên điện thoại vật lý hay Safari.
+- Báo cáo trình duyệt áp dụng cho website đã tạo, không bao gồm bảo đảm quyền truy cập của dịch vụ ngoài.
